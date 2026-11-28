@@ -1,5 +1,6 @@
 {
   "codes": {
-    "06d18395a0312204269fbbaa287a39b3e1cbc0045f2916754566f4e2c0dc2506": {"money":100000,"unlock":["theme:halloween","wallpaper:halloween"],"expires":"2026-11-03T00:00:00+01:00"}
+    "06d18395a0312204269fbbaa287a39b3e1cbc0045f2916754566f4e2c0dc2506": {"money":100000,"unlock":["theme:halloween","wallpaper:halloween"],"expires":"2026-11-03T00:00:00+01:00"},
+    "dbe751100ee790c37c5dc33b0e913358d02f6cd9f0704ee472a1e5bbe5e6ad10": {"money":150000,"unlock":["theme:navidad","wallpaper:navidad"],"expires":"2027-01-07T00:00:00+01:00"}
   }
 }
